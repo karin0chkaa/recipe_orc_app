@@ -1,0 +1,20 @@
+name: recipe_ocr_app
+description: "Прототип распознавания рецептов с картинок"
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: 1.0.2
+  image_picker: 0.8.7
+  flutter_tesseract_ocr: 0.4.30
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/tessdata/rus.traineddata
+    - assets/tessdata_config.json
